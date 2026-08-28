@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Listar Clientes</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        nav a { margin-right: 15px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #2c3e50; color: #fff; }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Clientes</h1>
+        <p>Listagem de todos os clientes (GET)</p>
+    </header>
+
+    <main>
+        <nav>
+            <a href="listar.html">Listar</a>
+            <a href="cadastrar.html">Cadastrar</a>
+            <a href="editar.html">Editar</a>
+        </nav>
+
+        <h2>Lista de clientes</h2>
+
+        <button onclick="listar()">Atualizar lista</button>
+
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Nome</th>
+                <th>E-mail</th>
+                <th>Telefone</th>
+            </tr>
+            <tbody id="tabela"></tbody>
+        </table>
+    </main>
+
+    <script src="listar.js"></script>
+</body>
+
+</html>
